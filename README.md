@@ -4,7 +4,7 @@
 
 A production-style conversational booking platform that combines deterministic intent routing, persistent session state, safe provider abstractions, and regression-tested booking workflows.
 
-> **Portfolio edition:** This is a sanitised, generic demonstration derived from work on a production-style voice-booking system. Company credentials, customer data, private infrastructure, proprietary provider contracts, and operational details have been removed or replaced. **Publication still requires owner/company approval.**
+> **Portfolio edition:** This is a sanitised, generic demonstration derived from work on a production-style voice-booking system. Company credentials, customer data, private infrastructure, proprietary provider contracts, and operational details have been removed or replaced. Publication approval applies only to this portfolio edition; the private internal repository remains confidential.
 
 ## Problem Statement
 
@@ -213,14 +213,16 @@ See [Known Limitations](docs/KnownLimitations.md).
 - synthetic PII only;
 - fresh Git history;
 - secret, privacy, and infrastructure scans in CI;
-- publication gate remains closed pending owner approval.
+- public-release scope is limited to this sanitised portfolio edition.
 
 Run `python scripts/repository_guard.py all` before every commit.
 
-## Licence
+## License
 
-All rights are reserved pending owner/company approval. The placeholder `LICENSE` does not grant public reuse. See [Licence Review](docs/LicenseReview.md).
+This sanitised portfolio edition is available under the MIT License. See [LICENSE](LICENSE) for details.
+
+Publication scope and confidentiality boundaries are recorded in the [Public Release Review](docs/PublicReleaseReview.md).
 
 ## Author Contribution Statement
 
-This portfolio edition highlights my contributions to backend architecture, conversational state handling, booking workflows, integration logic, reliability improvements, and regression testing during an AI voice-agent internship project. It has been sanitised and generalised for public demonstration. It does not claim sole authorship of all underlying production work.
+This portfolio edition highlights my contributions to backend architecture, conversational state management, booking workflows, integration logic, production debugging, and regression testing during an AI voice-agent internship project. It has been sanitised and generalised for public demonstration. The original project was a broader team effort, and this edition does not claim sole authorship of the company system or represent the exact production source repository.

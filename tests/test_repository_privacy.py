@@ -13,9 +13,15 @@ def test_fresh_history_has_no_secret_or_local_path():
     assert history_findings() == []
 
 
-def test_publication_gate_is_not_removed():
+def test_publication_approval_preserves_confidentiality_boundaries():
     checklist = (ROOT / "PUBLICATION_APPROVAL_CHECKLIST.md").read_text(encoding="utf-8")
-    assert "NOT APPROVED FOR PUBLICATION" in checklist
+    assert "APPROVED FOR PUBLIC PORTFOLIO RELEASE" in checklist
+    assert "Publishing or relicensing the private internal repository" in checklist
+    assert "Exposing production credentials" in checklist
+    assert "Exposing customer" in checklist
+    assert "Exposing private infrastructure" in checklist
+    assert "Publishing real call transcripts" in checklist
+    assert "NOT APPROVED FOR PUBLICATION" not in checklist
 
 
 def test_environment_template_contains_no_values_for_provider_keys():

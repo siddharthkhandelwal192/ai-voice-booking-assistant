@@ -3,16 +3,16 @@
 <text x="60" y="78" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#172033">Repository language estimate</text>
 <text x="70" y="170" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Python</text>
 <rect x="330" y="140" width="800" height="46" rx="12" fill="#18C7C8"/>
-<text x="1148" y="170" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">2218</text>
+<text x="1148" y="170" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">2226</text>
 <text x="70" y="248" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Markdown</text>
-<rect x="330" y="218" width="151" height="46" rx="12" fill="#5B7CFA"/>
-<text x="499" y="248" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">419</text>
+<rect x="330" y="218" width="163" height="46" rx="12" fill="#5B7CFA"/>
+<text x="511" y="248" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">455</text>
 <text x="70" y="326" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">YAML</text>
 <rect x="330" y="296" width="41" height="46" rx="12" fill="#8B5CF6"/>
 <text x="389" y="326" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">116</text>
 <text x="70" y="404" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Mermaid</text>
-<rect x="330" y="374" width="27" height="46" rx="12" fill="#F59E0B"/>
-<text x="375" y="404" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">75</text>
+<rect x="330" y="374" width="26" height="46" rx="12" fill="#F59E0B"/>
+<text x="374" y="404" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">75</text>
 <text x="70" y="482" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">TOML</text>
 <rect x="330" y="452" width="10" height="46" rx="12" fill="#10B981"/>
 <text x="354" y="482" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">17</text>

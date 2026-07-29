@@ -1,12 +1,16 @@
 # Licence Review
 
-The public edition intentionally uses an all-rights-reserved placeholder. Repository evidence does not establish permission to publish internship-derived source or use company branding.
+The sanitised portfolio edition is approved for public release under the MIT License.
 
-Before publication, an authorised owner must approve:
+## Scope
 
-- public source scope;
-- project name and contribution statement;
-- architecture disclosure;
-- test-count and metric disclosure;
-- dependency and third-party attribution;
-- final open-source or source-available licence.
+- The MIT License applies only to this fresh-history, sanitised portfolio repository.
+- The copyright notice is `Copyright (c) 2026 Siddharth Khandelwal`.
+- The private internal repository is not relicensed and remains confidential.
+- Production credentials, customer data, private infrastructure, real transcripts, proprietary provider contracts, and company-confidential operational material remain excluded.
+
+## Attribution
+
+The portfolio describes Siddharth Khandelwal's contributions while acknowledging that the original internship project was a broader team effort. It does not claim sole authorship of the company system or represent the exact production source repository.
+
+Dependency licence families and third-party notices are documented separately in [Dependency Audit](DependencyAudit.md) and [Third-Party Notices](../THIRD_PARTY_NOTICES.md).

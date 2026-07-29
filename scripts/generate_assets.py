@@ -147,11 +147,13 @@ def card_image(
     draw.text((64, 83), subtitle, font=font(16), fill="#C7D4E8")
     y = 155
     for label, value in rows:
-        height = max(94, 38 + len(textwrap.wrap(value, 92)) * 24)
+        label_lines = textwrap.wrap(label, 28)
+        value_lines = textwrap.wrap(value, 88)
+        height = max(94, 38 + max(len(label_lines), len(value_lines)) * 24)
         draw.rounded_rectangle(
             (62, y, 1378, y + height), radius=18, fill=WHITE, outline="#D7DFEA", width=2
         )
-        draw.text((88, y + 24), label, font=font(18, bold=True), fill=accent)
+        wrapped(draw, label, (88, y + 24), 285, 18, accent, bold=True, spacing=6)
         wrapped(draw, value, (420, y + 22), 915, 18, INK, spacing=6)
         y += height + 18
         if y > 820:

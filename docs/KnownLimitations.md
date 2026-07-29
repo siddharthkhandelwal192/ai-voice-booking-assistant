@@ -6,4 +6,4 @@
 - No real audio, transcription provider, telephony latency, or concurrent call routing is exercised.
 - The booking catalogue and policies are fictional.
 - Existing-booking changes, refunds, and cancellations use safe handoff rather than private workflows.
-- Publication rights and licence remain pending owner/company approval.
+- The MIT License and publication approval apply only to this sanitised portfolio edition, not to the private internal repository or production source.
