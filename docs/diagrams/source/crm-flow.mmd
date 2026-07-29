@@ -1,0 +1,5 @@
+flowchart LR
+    Booking["Booking created"] --> Mask["Mask contact data"]
+    Mask --> Key["Key by booking ID"]
+    Key --> CRM["Mock CRM provider"]
+    CRM --> Once["One record only"]

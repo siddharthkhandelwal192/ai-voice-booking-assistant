@@ -1,0 +1,10 @@
+stateDiagram-v2
+    [*] --> Browsing
+    Browsing --> Qualifying: booking intent
+    Qualifying --> SelectingSlot: required fields known
+    SelectingSlot --> Contact: slot selected
+    Contact --> Reserved: confirmed contact
+    Reserved --> Confirmed: provider reports paid
+    Browsing --> Handoff: human request
+    Qualifying --> Handoff: complaint or cancellation
+    Handoff --> [*]

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report
+    url: https://example.com/security-contact
+    about: Replace this placeholder with an approved private contact before publication.

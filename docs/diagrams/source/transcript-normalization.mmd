@@ -1,0 +1,6 @@
+flowchart LR
+    Raw["Raw transcript"] --> Exact["Exact canonical match"]
+    Exact --> Alias["Known alias map"]
+    Alias --> Fuzzy["High-threshold fuzzy match"]
+    Fuzzy --> Negation["Preserve negation"]
+    Negation --> Entities["Extract entities"]

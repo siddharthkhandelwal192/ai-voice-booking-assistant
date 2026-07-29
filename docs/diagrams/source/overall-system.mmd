@@ -1,0 +1,9 @@
+flowchart LR
+    Customer["Customer"] --> Voice["Voice provider"]
+    Voice --> API["FastAPI transport"]
+    API --> Normalize["Transcript normalizer"]
+    Normalize --> Router["Deterministic router"]
+    Router --> State["Session state"]
+    Router --> Providers["Local provider abstractions"]
+    State --> Response["Voice-safe response"]
+    Providers --> Response

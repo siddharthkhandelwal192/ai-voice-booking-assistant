@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#F4F7FB"/>
+<text x="60" y="78" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#172033">Documentation coverage</text>
+<text x="70" y="170" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Architecture</text>
+<rect x="330" y="140" width="800" height="46" rx="12" fill="#18C7C8"/>
+<text x="1148" y="170" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">100</text>
+<text x="70" y="248" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">API</text>
+<rect x="330" y="218" width="800" height="46" rx="12" fill="#5B7CFA"/>
+<text x="1148" y="248" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">100</text>
+<text x="70" y="326" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Testing</text>
+<rect x="330" y="296" width="800" height="46" rx="12" fill="#8B5CF6"/>
+<text x="1148" y="326" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">100</text>
+<text x="70" y="404" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Security</text>
+<rect x="330" y="374" width="800" height="46" rx="12" fill="#F59E0B"/>
+<text x="1148" y="404" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">100</text>
+<text x="70" y="482" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Case study</text>
+<rect x="330" y="452" width="800" height="46" rx="12" fill="#10B981"/>
+<text x="1148" y="482" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">100</text>
+</svg>

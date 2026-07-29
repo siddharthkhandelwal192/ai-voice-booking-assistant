@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible problem using synthetic data only.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Synthetic scenario
+      description: Do not include customer data, credentials, or private provider details.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour and first incorrect turn
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Reproduction test
+      description: Link or paste a synthetic deterministic reproducer.

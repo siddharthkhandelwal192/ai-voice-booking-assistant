@@ -1,0 +1,6 @@
+flowchart LR
+    Booking["Synthetic booking"] --> URL["Demo checkout URL"]
+    URL --> Pending["RESERVED"]
+    Pending --> Poll["Payment provider status"]
+    Poll -->|unpaid| Pending
+    Poll -->|paid| Confirmed["CONFIRMED"]

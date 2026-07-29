@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="760" viewBox="0 0 1500 760">
+<rect width="1500" height="760" fill="#F4F7FB"/>
+<text x="70" y="95" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#172033">Availability and booking</text>
+<rect x="120" y="310" width="190" height="120" rx="24" fill="#FFFFFF" stroke="#18C7C8" stroke-width="4"/>
+<text x="215.0" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Details</text>
+<line x1="310" y1="370" x2="326" y2="370" stroke="#5F6B7A" stroke-width="4"/>
+<polygon points="326,362 334,370 326,378" fill="#5F6B7A"/>
+<rect x="334" y="310" width="190" height="120" rx="24" fill="#FFFFFF" stroke="#5B7CFA" stroke-width="4"/>
+<text x="429.0" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Search</text>
+<line x1="524" y1="370" x2="540" y2="370" stroke="#5F6B7A" stroke-width="4"/>
+<polygon points="540,362 548,370 540,378" fill="#5F6B7A"/>
+<rect x="548" y="310" width="190" height="120" rx="24" fill="#FFFFFF" stroke="#18C7C8" stroke-width="4"/>
+<text x="643.0" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Slots</text>
+<line x1="738" y1="370" x2="754" y2="370" stroke="#5F6B7A" stroke-width="4"/>
+<polygon points="754,362 762,370 754,378" fill="#5F6B7A"/>
+<rect x="762" y="310" width="190" height="120" rx="24" fill="#FFFFFF" stroke="#5B7CFA" stroke-width="4"/>
+<text x="857.0" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Contact</text>
+<line x1="952" y1="370" x2="968" y2="370" stroke="#5F6B7A" stroke-width="4"/>
+<polygon points="968,362 976,370 968,378" fill="#5F6B7A"/>
+<rect x="976" y="310" width="190" height="120" rx="24" fill="#FFFFFF" stroke="#18C7C8" stroke-width="4"/>
+<text x="1071.0" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Create</text>
+<line x1="1166" y1="370" x2="1182" y2="370" stroke="#5F6B7A" stroke-width="4"/>
+<polygon points="1182,362 1190,370 1182,378" fill="#5F6B7A"/>
+<rect x="1190" y="310" width="190" height="120" rx="24" fill="#FFFFFF" stroke="#5B7CFA" stroke-width="4"/>
+<text x="1285.0" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Reserved</text>
+<text x="70" y="700" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">Sanitised generic architecture • synthetic local providers</text>
+</svg>

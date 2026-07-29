@@ -1,0 +1,6 @@
+flowchart TD
+    Browser["Local Swagger / client"] --> Uvicorn["Uvicorn"]
+    Uvicorn --> FastAPI["FastAPI app"]
+    FastAPI --> Memory["In-memory state"]
+    FastAPI --> Mocks["Mock providers"]
+    Mocks --> Synthetic["Synthetic data only"]

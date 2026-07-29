@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#F4F7FB"/>
+<text x="60" y="78" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#172033">Endpoint category summary</text>
+<text x="70" y="170" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Conversation</text>
+<rect x="330" y="140" width="400" height="46" rx="12" fill="#18C7C8"/>
+<text x="748" y="170" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">2</text>
+<text x="70" y="248" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Demo</text>
+<rect x="330" y="218" width="800" height="46" rx="12" fill="#5B7CFA"/>
+<text x="1148" y="248" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">4</text>
+<text x="70" y="326" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Operations</text>
+<rect x="330" y="296" width="200" height="46" rx="12" fill="#8B5CF6"/>
+<text x="548" y="326" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">1</text>
+</svg>

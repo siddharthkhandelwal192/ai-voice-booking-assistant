@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant C as Customer
+    participant V as Voice provider
+    participant A as API
+    participant S as Conversation service
+    C->>V: Latest utterance
+    V->>A: Session ID and message
+    A->>S: Validated request
+    S-->>A: Final response
+    A-->>V: Response-only contract
+    V-->>C: Spoken response

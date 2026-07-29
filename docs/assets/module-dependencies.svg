@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#F4F7FB"/>
+<text x="60" y="78" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#172033">Module dependency overview</text>
+<text x="70" y="170" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Service</text>
+<rect x="330" y="140" width="800" height="46" rx="12" fill="#18C7C8"/>
+<text x="1148" y="170" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">5</text>
+<text x="70" y="248" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Providers</text>
+<rect x="330" y="218" width="640" height="46" rx="12" fill="#5B7CFA"/>
+<text x="988" y="248" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">4</text>
+<text x="70" y="326" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">State</text>
+<rect x="330" y="296" width="480" height="46" rx="12" fill="#8B5CF6"/>
+<text x="828" y="326" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">3</text>
+<text x="70" y="404" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">API</text>
+<rect x="330" y="374" width="320" height="46" rx="12" fill="#F59E0B"/>
+<text x="668" y="404" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">2</text>
+<text x="70" y="482" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Normalizer</text>
+<rect x="330" y="452" width="320" height="46" rx="12" fill="#10B981"/>
+<text x="668" y="482" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">2</text>
+</svg>

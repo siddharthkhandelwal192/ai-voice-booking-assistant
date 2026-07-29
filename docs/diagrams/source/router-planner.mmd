@@ -1,0 +1,8 @@
+flowchart TD
+    Input["Normalized utterance"] --> Priority{"Priority"}
+    Priority --> Handoff["Human / complaint / cancellation"]
+    Priority --> Direct["Direct information"]
+    Priority --> Correction["Correction or rejection"]
+    Priority --> Availability["Availability"]
+    Priority --> Booking["Booking qualification"]
+    Handoff --> Terminal["Terminal handoff"]

@@ -1,0 +1,8 @@
+flowchart TD
+    Details["Validated details"] --> Search["Availability provider"]
+    Search --> Slots{"Matching slots?"}
+    Slots -->|No| Alternative["Offer verified alternative"]
+    Slots -->|Yes| Select["Customer selects slot"]
+    Select --> Contact["Collect contact"]
+    Contact --> Create["Idempotent booking create"]
+    Create --> Reserved["RESERVED"]

@@ -1,0 +1,6 @@
+flowchart TD
+    Turn["Customer turn"] --> Trigger{"Human, complaint, cancellation?"}
+    Trigger -->|No| Route["Normal route"]
+    Trigger -->|Yes| Context["Preserve context"]
+    Context --> Handoff["Human handoff"]
+    Handoff --> Stop["Stop qualification"]
