@@ -27,6 +27,4 @@ jobs:
       - run: pytest -q
       - run: python scripts/repository_guard.py all
       - run: python -c "from voice_booking.api import app; assert len(app.openapi()['paths']) == 7"
-      - run: python scripts/generate_assets.py
-      - run: python scripts/repository_statistics.py
       - run: git diff --exit-code

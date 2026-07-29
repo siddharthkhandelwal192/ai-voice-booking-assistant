@@ -6,6 +6,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 EXCLUDED_PARTS = {".git", ".venv", "__pycache__", ".pytest_cache", ".ruff_cache"}
@@ -23,6 +24,38 @@ PUBLIC_IP = re.compile(
     r"(?:\.(?:\d|[1-9]\d|1\d\d|2[0-4]\d|25[0-5])){3}(?![\d.])"
 )
 URL = re.compile(r"https?://[^\s\"')>]+")
+MARKDOWN_LINK = re.compile(r"(!?)\[([^\]]*)\]\(([^)]+)\)")
+REQUIRED_ASSETS = {
+    "docs/assets/readme-hero.png",
+    "docs/assets/social-preview.png",
+    "docs/assets/repository-languages.png",
+    "docs/assets/screenshots/directory-overview.png",
+    "docs/assets/screenshots/regression-summary.png",
+    "docs/assets/screenshots/sample-conversation.png",
+    "docs/assets/screenshots/swagger.png",
+}
+MIT_LICENSE = """MIT License
+
+Copyright (c) 2026 Siddharth Khandelwal
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+"""
 
 
 def files() -> list[Path]:
@@ -134,6 +167,54 @@ def test_manifest_findings() -> list[str]:
     return []
 
 
+def documentation_findings() -> list[str]:
+    findings = []
+    for path, text in text_files():
+        if path.suffix.lower() != ".md":
+            continue
+        relative = path.relative_to(ROOT).as_posix()
+        for image_marker, label, target in MARKDOWN_LINK.findall(text):
+            if image_marker and not label.strip():
+                findings.append(f"empty image alt text: {relative}")
+            target = target.strip().split(' "', 1)[0].strip("<>")
+            if target.startswith(("http://", "https://", "mailto:", "#")):
+                continue
+            local_target = unquote(target.split("#", 1)[0])
+            if local_target and not (path.parent / local_target).resolve().exists():
+                findings.append(f"broken documentation link: {relative}")
+    return findings
+
+
+def asset_findings() -> list[str]:
+    findings = []
+    for relative in sorted(REQUIRED_ASSETS):
+        path = ROOT / relative
+        if not path.is_file() or path.stat().st_size == 0:
+            findings.append(f"required asset missing or empty: {relative}")
+    private_markers = (
+        b"/" + b"Users" + b"/",
+        b"\\" + b"Users" + b"\\",
+        b"siddkh10",
+        b"freemyip.com",
+    )
+    for path in files():
+        if path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp"}:
+            continue
+        content = path.read_bytes()
+        if any(marker.lower() in content.lower() for marker in private_markers):
+            findings.append(f"private metadata marker in asset: {path.relative_to(ROOT)}")
+    return findings
+
+
+def license_findings() -> list[str]:
+    path = ROOT / "LICENSE"
+    if not path.is_file():
+        return ["MIT LICENSE file is missing"]
+    if path.read_text(encoding="utf-8") != MIT_LICENSE:
+        return ["LICENSE does not match the approved canonical MIT text"]
+    return []
+
+
 def run(command: str) -> int:
     checks = []
     if command in {"secrets", "all"}:
@@ -144,6 +225,12 @@ def run(command: str) -> int:
         checks.extend(history_findings())
     if command in {"tests", "all"}:
         checks.extend(test_manifest_findings())
+    if command in {"docs", "all"}:
+        checks.extend(documentation_findings())
+    if command in {"assets", "all"}:
+        checks.extend(asset_findings())
+    if command in {"license", "all"}:
+        checks.extend(license_findings())
     if checks:
         print("\n".join(checks))
         return 1
@@ -153,7 +240,10 @@ def run(command: str) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["secrets", "privacy", "history", "tests", "all"])
+    parser.add_argument(
+        "command",
+        choices=["secrets", "privacy", "history", "tests", "docs", "assets", "license", "all"],
+    )
     return run(parser.parse_args().command)
 
 
