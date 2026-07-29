@@ -3,19 +3,19 @@
 <text x="60" y="78" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#172033">Repository language estimate</text>
 <text x="70" y="170" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Python</text>
 <rect x="330" y="140" width="800" height="46" rx="12" fill="#18C7C8"/>
-<text x="1148" y="170" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">2306</text>
+<text x="1148" y="170" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">2970</text>
 <text x="70" y="248" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Markdown</text>
-<rect x="330" y="218" width="157" height="46" rx="12" fill="#5B7CFA"/>
-<text x="505" y="248" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">455</text>
+<rect x="330" y="218" width="122" height="46" rx="12" fill="#5B7CFA"/>
+<text x="470" y="248" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">454</text>
 <text x="70" y="326" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">YAML</text>
-<rect x="330" y="296" width="39" height="46" rx="12" fill="#8B5CF6"/>
-<text x="387" y="326" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">114</text>
+<rect x="330" y="296" width="30" height="46" rx="12" fill="#8B5CF6"/>
+<text x="378" y="326" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">114</text>
 <text x="70" y="404" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Mermaid</text>
 <rect x="330" y="374" width="26" height="46" rx="12" fill="#F59E0B"/>
-<text x="374" y="404" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">75</text>
+<text x="374" y="404" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">99</text>
 <text x="70" y="482" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">TOML</text>
 <rect x="330" y="452" width="10" height="46" rx="12" fill="#10B981"/>
-<text x="353" y="482" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">17</text>
+<text x="352" y="482" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">17</text>
 <text x="70" y="560" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Text</text>
 <rect x="330" y="530" width="10" height="46" rx="12" fill="#64748B"/>
 <text x="350" y="560" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">8</text>

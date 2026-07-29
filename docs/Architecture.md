@@ -30,3 +30,35 @@ Provider protocols define the boundary where a real deployment would authenticat
 ## Diagrams
 
 Mermaid source is under `docs/diagrams/source/`; SVG and PNG assets are under `docs/assets/diagrams/`.
+
+### Implemented Runtime
+
+![Layered system architecture](assets/diagrams/overall-system.png)
+
+### Routing and State
+
+![Latest-intent routing](assets/diagrams/router-planner.png)
+
+![Conversation state machine](assets/diagrams/booking-state.png)
+
+### Booking, Payment, and CRM
+
+![Availability and booking](assets/diagrams/availability-booking.png)
+
+![Payment-state transition](assets/diagrams/payment-flow.png)
+
+![Privacy-safe CRM persistence](assets/diagrams/crm-flow.png)
+
+### Safety and Runtime Boundaries
+
+![Terminal escalation](assets/diagrams/escalation-flow.png)
+
+![Constrained transcript normalisation](assets/diagrams/transcript-normalization.png)
+
+![Local deployment topology](assets/diagrams/local-deployment.png)
+
+### Conceptual Extension
+
+The following diagram is a future-facing design exploration inspired by layered multi-agent systems. It is not part of the implemented public runtime.
+
+![Conceptual multi-agent expansion blueprint](assets/diagrams/conceptual-agent-blueprint.png)

@@ -40,22 +40,13 @@ Voice booking is more than speech-to-text plus a chatbot. Customers interrupt, c
 
 ![Sanitised architecture overview](docs/assets/diagrams/overall-system.png)
 
-```mermaid
-flowchart LR
-    Customer["Customer"] --> Voice["Voice provider"]
-    Voice --> API["FastAPI transport"]
-    API --> Normalizer["Transcript normalizer"]
-    Normalizer --> Router["Deterministic router"]
-    Router --> State["Conversation state"]
-    Router --> Availability["Availability provider"]
-    Router --> Booking["Booking provider"]
-    Booking --> Payment["Payment provider"]
-    Booking --> CRM["CRM provider"]
-    Router --> Handoff["Human handoff"]
-    State --> Response["Voice-safe response"]
-```
-
 The public edition uses local in-memory mocks for every provider. See [Architecture](docs/Architecture.md).
+
+### Conceptual Multi-Agent Expansion
+
+The implemented portfolio runtime above is deterministic. The following diagram is an explicitly conceptual extension showing how the same boundaries could evolve into specialised agents without changing the public demo's claims.
+
+![Conceptual multi-agent expansion blueprint](docs/assets/diagrams/conceptual-agent-blueprint.png)
 
 ## Key Engineering Challenges
 

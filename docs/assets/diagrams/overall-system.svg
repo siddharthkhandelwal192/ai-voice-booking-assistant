@@ -1,31 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="760" viewBox="0 0 1500 760">
-<rect width="1500" height="760" fill="#F4F7FB"/>
-<text x="70" y="95" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#172033">Overall system architecture</text>
-<rect x="72" y="310" width="173" height="120" rx="24" fill="#FFFFFF" stroke="#18C7C8" stroke-width="4"/>
-<text x="158.5" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Voice</text>
-<line x1="245" y1="370" x2="261" y2="370" stroke="#5F6B7A" stroke-width="4"/>
-<polygon points="261,362 269,370 261,378" fill="#5F6B7A"/>
-<rect x="269" y="310" width="173" height="120" rx="24" fill="#FFFFFF" stroke="#5B7CFA" stroke-width="4"/>
-<text x="355.5" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">API</text>
-<line x1="442" y1="370" x2="458" y2="370" stroke="#5F6B7A" stroke-width="4"/>
-<polygon points="458,362 466,370 458,378" fill="#5F6B7A"/>
-<rect x="466" y="310" width="173" height="120" rx="24" fill="#FFFFFF" stroke="#18C7C8" stroke-width="4"/>
-<text x="552.5" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Normalizer</text>
-<line x1="639" y1="370" x2="655" y2="370" stroke="#5F6B7A" stroke-width="4"/>
-<polygon points="655,362 663,370 655,378" fill="#5F6B7A"/>
-<rect x="663" y="310" width="173" height="120" rx="24" fill="#FFFFFF" stroke="#5B7CFA" stroke-width="4"/>
-<text x="749.5" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Router</text>
-<line x1="836" y1="370" x2="852" y2="370" stroke="#5F6B7A" stroke-width="4"/>
-<polygon points="852,362 860,370 852,378" fill="#5F6B7A"/>
-<rect x="860" y="310" width="173" height="120" rx="24" fill="#FFFFFF" stroke="#18C7C8" stroke-width="4"/>
-<text x="946.5" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">State</text>
-<line x1="1033" y1="370" x2="1049" y2="370" stroke="#5F6B7A" stroke-width="4"/>
-<polygon points="1049,362 1057,370 1049,378" fill="#5F6B7A"/>
-<rect x="1057" y="310" width="173" height="120" rx="24" fill="#FFFFFF" stroke="#5B7CFA" stroke-width="4"/>
-<text x="1143.5" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Providers</text>
-<line x1="1230" y1="370" x2="1246" y2="370" stroke="#5F6B7A" stroke-width="4"/>
-<polygon points="1246,362 1254,370 1246,378" fill="#5F6B7A"/>
-<rect x="1254" y="310" width="173" height="120" rx="24" fill="#FFFFFF" stroke="#18C7C8" stroke-width="4"/>
-<text x="1340.5" y="377" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Response</text>
-<text x="70" y="700" font-family="Arial,sans-serif" font-size="18" fill="#5F6B7A">Sanitised generic architecture • synthetic local providers</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E182C"/><stop offset="1" stop-color="#1A2750"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#365077"/></pattern>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="8" dy="10" stdDeviation="8" flood-color="#050A14" flood-opacity=".75"/></filter>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#8EA3C3"/></marker>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<rect x="0" y="210" width="1600" height="590" fill="url(#grid)" opacity=".6"/>
+<text x="65" y="72" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.5" fill="#18C7C8">SYSTEM DESIGN • SANITISED PORTFOLIO</text>
+<text x="65" y="133" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">Layered conversational booking architecture</text>
+<text x="67" y="174" font-family="Arial,sans-serif" font-size="20" fill="#AFC0D8">Transport, deterministic orchestration, state safety, and provider boundaries</text>
+<rect x="55" y="225" width="300" height="500" rx="28" fill="#101D34" stroke="#2A3F62" stroke-width="2"/>
+<rect x="75" y="243" width="170" height="34" rx="16" fill="#152943" stroke="#18C7C8"/>
+<text x="90" y="265" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#18C7C8">TRANSPORT</text>
+<rect x="380" y="225" width="610" height="500" rx="28" fill="#101D34" stroke="#2A3F62" stroke-width="2"/>
+<rect x="400" y="243" width="171" height="34" rx="16" fill="#152943" stroke="#5B7CFA"/>
+<text x="415" y="265" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#5B7CFA">CONVERSATION CORE</text>
+<rect x="1015" y="225" width="530" height="500" rx="28" fill="#101D34" stroke="#2A3F62" stroke-width="2"/>
+<rect x="1035" y="243" width="170" height="34" rx="16" fill="#152943" stroke="#8B5CF6"/>
+<text x="1050" y="265" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#8B5CF6">EFFECTS &amp; SAFETY</text>
+<path d="M 205 419 L 205 467 L 205 467 L 205 515" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="165" y="436" width="81" height="26" rx="10" fill="#0B1528" stroke="#314B71"/>
+<text x="205" y="454" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#AFC0D8">utterance</text>
+<path d="M 315 567 L 367 567 L 367 367 L 420 367" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="334" y="336" width="67" height="26" rx="10" fill="#0B1528" stroke="#314B71"/>
+<text x="367" y="354" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#AFC0D8">request</text>
+<path d="M 640 367 L 670 367 L 670 327 L 700 327" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 810 379 L 810 404 L 810 404 L 810 430" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 700 482 L 670 482 L 670 587 L 640 587" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="619" y="556" width="102" height="26" rx="10" fill="#0B1528" stroke="#314B71"/>
+<text x="670" y="574" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#AFC0D8">read / write</text>
+<path d="M 920 482 L 985 482 L 985 327 L 1050 327" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="941" y="296" width="88" height="26" rx="10" fill="#0B1528" stroke="#314B71"/>
+<text x="985" y="314" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#AFC0D8">tool route</text>
+<path d="M 1270 327 L 1285 327 L 1285 327 L 1300 327" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1252" y="296" width="67" height="26" rx="10" fill="#0B1528" stroke="#314B71"/>
+<text x="1285" y="314" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#AFC0D8">effects</text>
+<path d="M 920 482 L 985 482 L 985 537 L 1050 537" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="955" y="506" width="60" height="26" rx="10" fill="#0B1528" stroke="#314B71"/>
+<text x="985" y="524" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#AFC0D8">safety</text>
+<path d="M 640 587 L 970 587 L 970 557 L 1300 557" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="937" y="526" width="67" height="26" rx="10" fill="#0B1528" stroke="#314B71"/>
+<text x="970" y="544" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#AFC0D8">context</text>
+<path d="M 1402 379 L 1402 442 L 1402 442 L 1402 505" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1372" y="411" width="60" height="26" rx="10" fill="#0B1528" stroke="#314B71"/>
+<text x="1402" y="429" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#AFC0D8">result</text>
+<path d="M 1270 537 L 1285 537 L 1285 557 L 1300 557" fill="none" stroke="#667C9F" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1255" y="526" width="60" height="26" rx="10" fill="#0B1528" stroke="#314B71"/>
+<text x="1285" y="544" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#AFC0D8">policy</text>
+<rect x="95" y="315" width="220" height="104" rx="24" fill="#172944" stroke="#18C7C8" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="136" cy="358" r="25" fill="#0F1B31" stroke="#18C7C8" stroke-width="2"/>
+<text x="136" y="363" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#18C7C8">CU</text>
+<text x="173" y="353" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Customer</text>
+<text x="173" y="381" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Natural voice turn</text>
+<rect x="95" y="515" width="220" height="104" rx="24" fill="#172944" stroke="#38BDF8" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="136" cy="558" r="25" fill="#0F1B31" stroke="#38BDF8" stroke-width="2"/>
+<text x="136" y="563" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#38BDF8">VG</text>
+<text x="173" y="553" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Voice gateway</text>
+<text x="173" y="581" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Session + transcript</text>
+<rect x="420" y="315" width="220" height="104" rx="24" fill="#172944" stroke="#5B7CFA" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="461" cy="358" r="25" fill="#0F1B31" stroke="#5B7CFA" stroke-width="2"/>
+<text x="461" y="363" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#5B7CFA">API</text>
+<text x="498" y="353" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">FastAPI transport</text>
+<text x="498" y="381" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Validation contracts</text>
+<rect x="700" y="275" width="220" height="104" rx="24" fill="#172944" stroke="#18C7C8" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="741" cy="318" r="25" fill="#0F1B31" stroke="#18C7C8" stroke-width="2"/>
+<text x="741" y="323" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#18C7C8">N</text>
+<text x="778" y="313" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Normalizer</text>
+<text x="778" y="341" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Aliases + negation</text>
+<rect x="700" y="430" width="220" height="104" rx="24" fill="#172944" stroke="#8B5CF6" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="741" cy="473" r="25" fill="#0F1B31" stroke="#8B5CF6" stroke-width="2"/>
+<text x="741" y="478" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#8B5CF6">R</text>
+<text x="778" y="468" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Intent router</text>
+<text x="778" y="496" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Latest-intent priority</text>
+<rect x="420" y="535" width="220" height="104" rx="24" fill="#172944" stroke="#35D07F" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="461" cy="578" r="25" fill="#0F1B31" stroke="#35D07F" stroke-width="2"/>
+<text x="461" y="583" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#35D07F">S</text>
+<text x="498" y="573" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Session state</text>
+<text x="498" y="601" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Isolated memory</text>
+<rect x="1050" y="275" width="220" height="104" rx="24" fill="#172944" stroke="#FFB454" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="1091" cy="318" r="25" fill="#0F1B31" stroke="#FFB454" stroke-width="2"/>
+<text x="1091" y="323" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#FFB454">P</text>
+<text x="1128" y="313" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Provider layer</text>
+<text x="1128" y="341" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Safe interfaces</text>
+<rect x="1300" y="275" width="205" height="104" rx="24" fill="#172944" stroke="#35D07F" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="1341" cy="318" r="25" fill="#0F1B31" stroke="#35D07F" stroke-width="2"/>
+<text x="1341" y="323" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#35D07F">B</text>
+<text x="1378" y="313" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Booking effects</text>
+<text x="1378" y="341" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Idempotent writes</text>
+<rect x="1050" y="485" width="220" height="104" rx="24" fill="#172944" stroke="#F472B6" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="1091" cy="528" r="25" fill="#0F1B31" stroke="#F472B6" stroke-width="2"/>
+<text x="1091" y="533" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#F472B6">G</text>
+<text x="1128" y="523" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Conversation guard</text>
+<text x="1128" y="551" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Loops + handoff</text>
+<rect x="1300" y="505" width="205" height="104" rx="24" fill="#172944" stroke="#18C7C8" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="1341" cy="548" r="25" fill="#0F1B31" stroke="#18C7C8" stroke-width="2"/>
+<text x="1341" y="553" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#18C7C8">RX</text>
+<text x="1378" y="543" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Response contract</text>
+<text x="1378" y="571" font-family="Arial,sans-serif" font-size="13" fill="#AFC0D8">Voice-safe output</text>
+<rect x="65" y="812" width="585" height="43" rx="18" fill="#10243A" stroke="#274967"/>
+<text x="88" y="839" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#9FDDE1">DETERMINISTIC • IDEMPOTENT • PRIVACY-SAFE • SYNTHETIC</text>
 </svg>

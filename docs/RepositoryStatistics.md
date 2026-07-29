@@ -4,12 +4,12 @@ Locally calculated estimates from tracked-style source files. Generated assets, 
 
 | Language | Files | Code | Comments | Blank | Code share |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Python | 26 | 2306 | 0 | 359 | 77.5% |
-| Markdown | 24 | 455 | 96 | 231 | 15.3% |
-| YAML | 6 | 114 | 0 | 6 | 3.8% |
-| Mermaid | 10 | 75 | 0 | 0 | 2.5% |
-| TOML | 1 | 17 | 0 | 4 | 0.6% |
-| Text | 2 | 8 | 0 | 1 | 0.3% |
+| Python | 26 | 2970 | 0 | 380 | 81.1% |
+| Markdown | 24 | 454 | 102 | 249 | 12.4% |
+| YAML | 6 | 114 | 0 | 6 | 3.1% |
+| Mermaid | 11 | 99 | 0 | 3 | 2.7% |
+| TOML | 1 | 17 | 0 | 4 | 0.5% |
+| Text | 2 | 8 | 0 | 1 | 0.2% |
 
 ## Supporting Visuals
 

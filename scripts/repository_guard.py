@@ -26,6 +26,8 @@ PUBLIC_IP = re.compile(
 URL = re.compile(r"https?://[^\s\"')>]+")
 MARKDOWN_LINK = re.compile(r"(!?)\[([^\]]*)\]\(([^)]+)\)")
 REQUIRED_ASSETS = {
+    "docs/assets/diagrams/conceptual-agent-blueprint.png",
+    "docs/assets/diagrams/overall-system.png",
     "docs/assets/readme-hero.png",
     "docs/assets/social-preview.png",
     "docs/assets/repository-languages.png",
