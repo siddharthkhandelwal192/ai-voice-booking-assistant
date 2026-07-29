@@ -1,0 +1,27 @@
+flowchart TB
+    subgraph Journey["Customer Journey Layer"]
+        Channel["Channel Agent"] --> Qualification["Qualification Agent"]
+        Qualification --> Booking["Booking Agent"]
+        Qualification --> Handoff["Handoff Agent"]
+    end
+
+    subgraph Intelligence["Decision Intelligence Layer"]
+        Intent["Intent Agent"] --> Policy["Policy Agent"]
+        Policy --> Insight["Insight Agent"]
+    end
+
+    subgraph Operations["Operations and Feedback Layer"]
+        Payment["Payment Agent"]
+        CRM["CRM Agent"]
+        FollowUp["Follow-up Agent"]
+        Reporting["Reporting Agent"]
+    end
+
+    Qualification -. signals .-> Intent
+    Policy -. decision .-> Booking
+    Booking --> Payment
+    Booking --> CRM
+    Payment --> FollowUp
+    CRM --> Reporting
+    Insight --> Reporting
+    Reporting -. feedback .-> Qualification
